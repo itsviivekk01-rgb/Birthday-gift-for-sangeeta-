@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe4ef">
+<title>A Little Birthday Universe ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Sacramento&display=swap');
+:root{--pink:#ff9fc4;--rose:#f36f9f;--lilac:#e5c5ff;--cream:#fff9fc;--ink:#68445a;--glass:rgba(255,255,255,.72)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff0f6,#ffe5f0 48%,#fff8fb);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;background:radial-gradient(circle at 20% 25%,#ffb6d1b8,transparent 28%),radial-gradient(circle at 80% 30%,#f5c8e899,transparent 30%),radial-gradient(circle at 50% 85%,#ffe0a8aa,transparent 28%);animation:aurora 18s ease-in-out infinite alternate}
+body:after{filter:blur(35px);opacity:.65;animation-duration:25s;animation-direction:alternate-reverse}
+@keyframes aurora{to{transform:translate3d(3%,-2%,0) rotate(8deg) scale(1.08)}}
+a{color:inherit}.topbar{position:fixed;z-index:20;top:14px;left:50%;transform:translateX(-50%);width:min(92%,760px);display:flex;justify-content:space-between;align-items:center;padding:10px 15px;border:1px solid #fff;background:#ffffffa8;backdrop-filter:blur(18px);border-radius:99px;box-shadow:0 8px 35px #bd83a522}
+.brand{font-weight:800;color:#d64f83}.topbar nav{display:flex;gap:13px;font-size:.82rem}.topbar nav a{text-decoration:none;opacity:.8}.topbar nav a:hover{color:#e64f8c}
+.music{border:0;border-radius:50%;width:38px;height:38px;background:#ffe0ed;color:#c34378;font-size:1.1rem;cursor:pointer}
+section{padding:100px 20px;position:relative;scroll-margin-top:65px}.wrap{max-width:1050px;margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding-top:110px;overflow:hidden}
+.hero-card,.glass{background:var(--glass);border:1px solid #fff;box-shadow:0 20px 70px #9e6c8b20;backdrop-filter:blur(18px);border-radius:32px}
+.hero-card{max-width:820px;padding:clamp(28px,6vw,70px);position:relative}
+.eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:#bd6590;font-weight:700}
+h1,h2,h3{font-family:'Playfair Display',serif}h1{font-size:clamp(3rem,9vw,6.8rem);line-height:1.02;margin:15px 0;color:#d94e87}h2{font-size:clamp(2.1rem,5vw,3.7rem);margin:0 0 15px;color:#bd5d91}h3{margin:0 0 9px;color:#b84e83;font-size:1.35rem}
+p{line-height:1.8}.lead{font-size:clamp(1rem,2.2vw,1.2rem);max-width:650px;margin:15px auto 25px;color:#765c70}
+.script{font-family:'Sacramento',cursive;font-size:clamp(2rem,5vw,3.5rem);color:#e45c94}.btn{border:0;border-radius:99px;padding:14px 25px;background:linear-gradient(110deg,#ff8db7,#e95792);color:white;font-weight:800;box-shadow:0 9px 25px #ec6d9c55;cursor:pointer;transition:.25s;font-size:.96rem}.btn:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 14px 30px #ec6d9c70}.btn:active{transform:scale(.97)}
+.floaties{position:absolute;inset:0;pointer-events:none;overflow:hidden}.floaty{position:absolute;bottom:-60px;opacity:.75;animation:floatUp linear infinite;font-size:clamp(18px,3vw,30px)}@keyframes floatUp{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+.hero-heart{font-size:clamp(3rem,8vw,6rem);display:inline-block;animation:beat 1.4s infinite;filter:drop-shadow(0 8px 15px #f06e9c55)}@keyframes beat{50%{transform:scale(1.16)}}
+.section-head{text-align:center;max-width:720px;margin:0 auto 38px}.section-head p{color:#80677b}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile{padding:25px;min-height:180px;transition:.3s}.tile:hover{transform:translateY(-7px) rotate(-.4deg)}.tile .emoji{font-size:2rem}.tile p{margin-bottom:0;color:#80677b}
+.wide{grid-column:span 2}.tile:nth-child(1){background:#fff8fb}.tile:nth-child(2){background:#f7f3ff}.tile:nth-child(3){background:#fff8ee}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.photo{min-height:240px;padding:12px;background:#fff;border-radius:17px;box-shadow:0 12px 35px #8c648c22;transform:rotate(var(--tilt));transition:.3s}.photo:hover{transform:rotate(0) translateY(-6px) scale(1.02)}.photo img,.photo video{width:100%;height:205px;object-fit:cover;border-radius:9px;background:#f8e5ef}.photo figcaption{text-align:center;font-family:'Sacramento',cursive;font-size:1.6rem;padding:8px 0 2px;color:#ba628b}
+.upload-panel{padding:22px;margin-top:22px;text-align:center}.upload-panel input{max-width:100%;margin:8px;padding:10px;background:#fff;border:1px dashed #e9a1c0;border-radius:12px;color:#805b72}
+.timeline{max-width:760px;margin:auto;display:grid;gap:15px}.memory{display:grid;grid-template-columns:65px 1fr;gap:15px;align-items:start;padding:20px}.memory .dot{width:54px;height:54px;border-radius:18px;background:#ffe2ef;display:grid;place-items:center;font-size:1.5rem}
+.letter-wrap{max-width:760px;margin:auto;text-align:center}.envelope{border:0;background:transparent;cursor:pointer;font-size:6rem;filter:drop-shadow(0 12px 15px #d36e9c33);transition:.3s}.envelope:hover{transform:translateY(-8px) rotate(-5deg)}.letter{display:none;text-align:left;padding:clamp(22px,5vw,45px);margin-top:15px;background:#fffaf0;border-radius:8px 28px 8px 28px;box-shadow:0 18px 45px #9c6b7b22;line-height:1.9;white-space:pre-line}.letter.show{display:block;animation:openLetter .6s ease}@keyframes openLetter{from{opacity:0;transform:translateY(15px) scale(.98)}to{opacity:1;transform:none}}
+.quiz{max-width:700px;margin:auto;padding:clamp(22px,5vw,40px);text-align:center}.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.answers button{border:1px solid #f0c3d6;border-radius:15px;background:#fff8fc;padding:14px;color:#885c76;font-weight:700;cursor:pointer}.answers button:hover{background:#ffe3ef}
+.jar{text-align:center}.jar-emoji{font-size:5rem;cursor:pointer;display:inline-block;transition:.3s}.jar-emoji:hover{transform:rotate(10deg) scale(1.1)}.wish-output{min-height:65px;font-family:'Playfair Display',serif;color:#bd5d91;font-size:1.3rem;margin:15px auto;max-width:600px}
+.video-box{max-width:780px;margin:auto;padding:15px}.video-box video{width:100%;max-height:440px;background:#2d1b2a;border-radius:22px}.video-box .hint{font-size:.85rem;color:#896e81}
+.cake{text-align:center}.cake-icon{font-size:7rem;filter:drop-shadow(0 12px 15px #ed83aa55);animation:bob 2.5s infinite}@keyframes bob{50%{transform:translateY(-10px)}}
+footer{text-align:center;padding:45px 20px 70px;color:#9b7189}.tiny{font-size:.85rem;color:#9b7b90}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+#confettiLayer{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}.confetti{position:absolute;top:-25px;animation:fall linear forwards;font-size:22px}
+@media(max-width:760px){.topbar nav{display:none}.grid{grid-template-columns:1fr}.wide{grid-column:span 1}.gallery{grid-template-columns:repeat(2,1fr)}section{padding:78px 15px}.hero{padding-top:95px}.memory{grid-template-columns:48px 1fr}.memory .dot{width:44px;height:44px}.tile{min-height:unset}}
+@media(max-width:430px){.gallery{grid-template-columns:1fr}.photo{max-width:340px;width:100%;margin:auto}.answers{grid-template-columns:1fr}.hero-card{border-radius:25px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="floaties" id="floaties" aria-hidden="true"></div>
+<header class="topbar"><div class="brand">♡ birthday universe</div><nav><a href="#reasons">Reasons</a><a href="#gallery">Gallery</a><a href="#letter">Letter</a><a href="#surprise">Surprise</a></nav><button class="music" id="musicBtn" title="Play Tum Se Hi" aria-label="Play Tum Se Hi">♫</button></header>
+
+<section class="hero" id="home">
+ <div class="hero-card reveal visible">
+  <div class="eyebrow">A tiny universe made to celebrate you</div>
+  <div class="hero-heart">💗</div>
+  <p class="script">Today is all about you</p>
+  <h1>Happy Birthday,<br><span id="heroName">Sangeeta</span>!</h1>
+  <p class="lead">Sangeeta, this little pink universe is filled with smiles, memories, sparkles and wishes — made especially for you. 🎀</p>
+  <a class="btn" href="#celebrate" style="display:inline-block;text-decoration:none">Open your surprise ✨</a>
+  <p class="tiny">Scroll slowly… there are little surprises waiting below ↓</p>
+ </div>
+</section>
+
+<section id="celebrate">
+ <div class="wrap section-head reveal"><div class="eyebrow">Chapter one · the celebration</div><h2>It's your special day! 🎂</h2><p>May today feel like a warm hug from the whole universe, with extra sprinkles and a thousand reasons to smile.</p></div>
+ <div class="wrap glass tile cake reveal"><div class="cake-icon">🎂</div><h2>Make a birthday wish</h2><p>Take a little moment, make a wish, and tap the button to send it into the stars.</p><button class="btn" id="wishBtn">Send my wish ✨</button><p id="wishMsg" class="script"></p></div>
+</section>
+
+<section id="reasons">
+ <div class="wrap section-head reveal"><div class="eyebrow">Chapter two · little things</div><h2>A few reasons you're wonderful 🌷</h2><p>It's the little things that make someone special. Here are a few lovely reminders.</p></div>
+ <div class="wrap grid">
+  <article class="glass tile wide reveal"><div class="emoji">✨</div><h3>Your kindness</h3><p>The warmth you share with people makes ordinary moments feel a little brighter.</p></article>
+  <article class="glass tile reveal"><div class="emoji">😊</div><h3>Your smile</h3><p>A little sunshine, even on an ordinary day.</p></article>
+  <article class="glass tile reveal"><div class="emoji">🌈</div><h3>Your bright spirit</h3><p>You bring your own colour to every room you walk into.</p></article>
+  <article class="glass tile wide reveal"><div class="emoji">🦋</div><h3>Your way of being you</h3><p>There is something lovely about the way you see the world. Never stop being wonderfully yourself.</p></article>
+  <article class="glass tile reveal"><div class="emoji">💫</div><h3>Your dreams</h3><p>May you keep finding new reasons to believe in all the good ahead.</p></article>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="wrap section-head reveal"><div class="eyebrow">Chapter three · memories</div><h2>A little memory gallery 📸</h2><p>Add your favourite photos below. They will appear here as cute scrapbook-style polaroids. Your files stay in this browser session and are not uploaded anywhere.</p></div>
+ <div class="wrap gallery" id="photoGallery">
+  <figure class="photo reveal" style="--tilt:-2deg"><img alt="Sample cute decoration" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=80"><figcaption>Birthday magic ✨</figcaption></figure>
+  <figure class="photo reveal" style="--tilt:2deg"><img alt="Pink flowers" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80"><figcaption>Little moments 🌸</figcaption></figure>
+  <figure class="photo reveal" style="--tilt:-1deg"><img alt="Fairy lights" src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=700&q=80"><figcaption>Endless sparkle 💖</figcaption></figure>
+ </div>
+ <div class="wrap glass upload-panel reveal"><h3>Make this gallery yours</h3><label>Choose photos <input type="file" id="photoUpload" accept="image/*" multiple></label><p class="tiny">Tip: choose 6–12 favourite photos for a fuller gallery.</p></div>
+</section>
+
+<section id="story">
+ <div class="wrap section-head reveal"><div class="eyebrow">Chapter four · scrapbook</div><h2>Little chapters, big smiles 🧸</h2><p>A few spaces to celebrate the moments that make this day memorable.</p></div>
+ <div class="wrap timeline">
+  <article class="glass memory reveal"><div class="dot">🌼</div><div><h3>A lovely beginning</h3><p>Some people make life feel a little brighter just by being themselves.</p></div></article>
+  <article class="glass memory reveal"><div class="dot">🎀</div><div><h3>The silly moments</h3><p>The random laughs, funny conversations and tiny things worth remembering.</p></div></article>
+  <article class="glass memory reveal"><div class="dot">🌟</div><div><h3>More memories ahead</h3><p>Here's to new places, new stories, and many more reasons to celebrate.</p></div></article>
+ </div>
+</section>
+
+<section id="video">
+ <div class="wrap section-head reveal"><div class="eyebrow">Chapter five · press play</div><h2>A little video surprise 🎬</h2><p>Add a birthday clip, a favourite montage or a personal video message.</p></div>
+ <div class="wrap glass video-box reveal"><video id="memoryVideo" controls playsinline poster="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1000&q=80"></video><div class="upload-panel"><label>Choose a video <input type="file" id="videoUpload" accept="video/*"></label><p class="hint">The selected video plays locally in this page. For sharing the website, place the video file beside the HTML and update the video source before publishing.</p></div></div>
+</section>
+
+<section id="letter">
+ <div class="wrap section-head reveal"><div class="eyebrow">Chapter six · a note for you</div><h2>A little letter 💌</h2><p>There's a message tucked inside. Tap the envelope to open it.</p></div>
+ <div class="letter-wrap reveal"><button class="envelope" id="envelope" aria-label="Open the birthday letter">💌</button><div class="letter" id="letterText">Dear Sangeeta,
+
+I hope this new year of your life is filled with kind people, peaceful days, exciting opportunities and moments that make you genuinely happy.
+
+Keep learning, laughing, exploring and being yourself. You deserve a year full of beautiful surprises and memories worth keeping.
+
+Have the loveliest birthday! 💗
+
+With warm wishes,
+[Your name]</div></div>
+</section>
+
+<section id="surprise">
+ <div class="wrap section-head reveal"><div class="eyebrow">Chapter seven · tiny game</div><h2>A mini birthday quiz 🎀</h2><p>A playful little pause before the final surprise.</p></div>
+ <div class="wrap glass quiz reveal"><div class="emoji" style="font-size:2.5rem">🦄</div><h3 id="quizQuestion">What should every birthday have?</h3><div class="answers" id="answers"><button data-answer="no">A pile of homework 📚</button><button data-answer="yes">Cake and laughter 🎂</button><button data-answer="no">An early alarm ⏰</button><button data-answer="no">A rainy Monday ☔</button></div><p id="quizResult" class="script" aria-live="polite"></p></div>
+</section>
+
+<section id="jar">
+ <div class="wrap section-head reveal"><div class="eyebrow">Chapter eight · wish jar</div><h2>Pick a little wish 🫙</h2><p>Tap the jar to reveal a tiny wish for the year ahead.</p></div>
+ <div class="wrap glass tile jar reveal"><div class="jar-emoji" id="jarBtn" role="button" tabindex="0" aria-label="Pick a birthday wish">🫙</div><div class="wish-output" id="jarWish">Your little wish is waiting…</div><button class="btn" id="anotherWish">Another wish 💫</button></div>
+</section>
+
+<section id="finale">
+ <div class="wrap glass tile cake reveal"><div class="eyebrow">The final chapter</div><div class="cake-icon">🎁</div><h2>One more thing…</h2><p class="lead">May the year ahead bring you courage for big dreams, calm for difficult days, laughter that lasts too long and countless reasons to feel proud of yourself.</p><p class="script" id="finalMessage">Sangeeta, may your world always be filled with soft skies, pretty little moments and endless reasons to smile. Happy Birthday! 💖</p><button class="btn" id="finalBtn">Celebrate again! 🎉</button></div>
+</section>
+<footer>Made with extra sprinkles, stardust and care <span>♡</span><br><span class="tiny">A birthday page to keep and customise.</span></footer>
+<div id="confettiLayer" aria-hidden="true"></div>
+<div id="musicPanel" class="glass" style="display:none;position:fixed;z-index:40;right:14px;bottom:14px;width:min(340px,calc(100% - 28px));padding:12px">
+ <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px"><strong style="color:#bd5d91">🎶 Tum Se Hi · Sangeeta's song</strong><button id="closeMusic" aria-label="Close music player" style="border:0;background:#ffe4ef;border-radius:50%;width:30px;height:30px;color:#a84e78">×</button></div>
+ <iframe id="songFrame" width="100%" height="170" src="" title="Tum Se Hi - official T-Series video" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border:0;border-radius:13px"></iframe>
+ <div class="tiny" style="margin-top:5px">Official video from T-Series · Internet connection required.</div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const floaties=$('#floaties');
+const symbols=['💗','💕','✨','🌸','🎀','🦋','⭐','💖'];
+for(let i=0;i<24;i++){const e=document.createElement('span');e.className='floaty';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];e.style.left=Math.random()*100+'%';e.style.animationDuration=(12+Math.random()*18)+'s';e.style.animationDelay=(-Math.random()*25)+'s';e.style.fontSize=(17+Math.random()*22)+'px';floaties.appendChild(e)}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal:not(.visible)').forEach(el=>observer.observe(el));
+$('#wishBtn').addEventListener('click',()=>{$('#wishMsg').textContent='Wish sent to the universe! 🌠';burst(90)});
+function burst(n=60){const layer=$('#confettiLayer');const icons=['💖','✨','🎉','🌸','🎀','💕'];for(let i=0;i<n;i++){const el=document.createElement('span');el.className='confetti';el.textContent=icons[Math.floor(Math.random()*icons.length)];el.style.left=Math.random()*100+'%';el.style.animationDuration=(2.5+Math.random()*3)+'s';el.style.animationDelay=(Math.random()*.7)+'s';el.style.transform=`rotate(${Math.random()*360}deg)`;layer.appendChild(el);setTimeout(()=>el.remove(),6500)}}
+$('#photoUpload').addEventListener('change',e=>{for(const file of e.target.files){if(!file.type.startsWith('image/'))continue;const url=URL.createObjectURL(file);const fig=document.createElement('figure');fig.className='photo reveal visible';fig.style.setProperty('--tilt',(Math.random()*5-2.5)+'deg');const img=document.createElement('img');img.src=url;img.alt='Your birthday memory';const cap=document.createElement('figcaption');cap.textContent='A favourite moment 💗';fig.append(img,cap);$('#photoGallery').append(fig)}});
+$('#videoUpload').addEventListener('change',e=>{const file=e.target.files[0];if(file){const video=$('#memoryVideo');if(video.dataset.url)URL.revokeObjectURL(video.dataset.url);const url=URL.createObjectURL(file);video.dataset.url=url;video.src=url;video.load()}});
+$('#envelope').addEventListener('click',()=>{$('#letterText').classList.toggle('show');$('#envelope').textContent=$('#letterText').classList.contains('show')?'💝':'💌'});
+$('#answers').addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;const yes=e.target.dataset.answer==='yes';$('#quizResult').textContent=yes?'Correct! Cake is always a good idea. 🍰':'Nice try! The birthday cake is still waiting. 😄';if(yes)burst(35)});
+const wishes=['May your confidence grow with every new adventure. 🌱','May you find joy in the little everyday things. 🌼','May kind people and good opportunities find you. ✨','May your biggest dreams feel a little closer this year. 🌈','May you always make time for laughter and rest. 🧸','May this year surprise you in the loveliest ways. 💖'];
+function pickWish(){$('#jarWish').textContent=wishes[Math.floor(Math.random()*wishes.length)];burst(18)}
+$('#jarBtn').addEventListener('click',pickWish);$('#jarBtn').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickWish()}});
+$('#anotherWish').addEventListener('click',pickWish);
+$('#finalBtn').addEventListener('click',()=>{burst(160);$('#finalMessage').textContent='Happy Birthday! Keep shining, growing and being wonderfully you. 💖'});
+// User-initiated official music embed; browsers do not allow reliable autoplay before a tap.
+$('#musicBtn').addEventListener('click',()=>{const panel=$('#musicPanel');panel.style.display='block';if(!$('#songFrame').src){$('#songFrame').src='https://www.youtube-nocookie.com/embed/mt9xg0mmt28?autoplay=1&rel=0'}$('#musicBtn').textContent='♪'});
+$('#closeMusic').addEventListener('click',()=>{$('#songFrame').src='';$('#musicPanel').style.display='none';$('#musicBtn').textContent='♫'});
+</script>
+</body>
+</html>
